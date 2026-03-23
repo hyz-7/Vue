@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- 必须先引入Vue 3库 -->
+  <script src="https://unpkg.com/vue@3"></script>
+</head>
+<body>
+  <!-- 挂载目标：id="app" -->
+  <div id="app">{{ msg }}</div>
+
+  <script>
+    // 1. 从Vue中解构出createApp
+    const { createApp } = Vue;
+
+    // 2. 创建应用并写setup逻辑
+    createApp({
+      setup() {
+        const msg = "Hello World!"; // 定义变量
+        return { msg }; // 返回给模板使用
+      }
+    }).mount('#app'); // 3. 挂载到#app元素
+  </script>
+</body>
+</html>
